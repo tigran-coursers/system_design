@@ -1,0 +1,137 @@
+<mxfile host="Electron" agent="system_design course generator" version="24.7.17" type="device" compressed="false">
+  <diagram id="08-url-shortener-1-create-link" name="1 Create link">
+    <mxGraphModel dx="1600" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="1-create-link-1" value="08 URL Shortener: create a short link (first version)" style="text;strokeColor=none;fillColor=none;fontColor=#1a1a1a;html=1;fontSize=22;fontStyle=1;align=left;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="30" y="16" width="1540" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="1-create-link-2" value="A developer built this quickly. Find the problems and place the red markers.&lt;br&gt;Then improve the flow on this page. Show the steps when a new code already exists.&lt;br&gt;You choose how codes are made." style="rounded=1;arcSize=6;whiteSpace=wrap;html=1;fontSize=13;fontColor=#1a1a1a;align=left;verticalAlign=top;spacingLeft=10;spacingTop=4;fillColor=#ffffff;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="30" y="62" width="1540" height="78" as="geometry" />
+        </mxCell>
+        <mxCell id="1-create-link-3" value="Risk markers and parts" style="rounded=1;arcSize=2;dashed=1;whiteSpace=wrap;html=1;fontSize=14;fontStyle=1;align=left;verticalAlign=top;spacingLeft=10;spacingTop=4;fillColor=#fafafa;strokeColor=#999999;fontColor=#555555;movable=0;resizable=0;connectable=0;" vertex="1" parent="1">
+          <mxGeometry x="30" y="158" width="270" height="712" as="geometry" />
+        </mxCell>
+        <mxCell id="1-create-link-4" value="Current design" style="rounded=1;arcSize=2;dashed=1;whiteSpace=wrap;html=1;fontSize=14;fontStyle=1;align=left;verticalAlign=top;spacingLeft=10;spacingTop=4;fillColor=#fafafa;strokeColor=#999999;fontColor=#555555;movable=0;resizable=0;connectable=0;" vertex="1" parent="1">
+          <mxGeometry x="320" y="158" width="1250" height="712" as="geometry" />
+        </mxCell>
+        <mxCell id="1-create-link-5" value="Marketing Browser" style="rounded=1;whiteSpace=wrap;html=1;fontSize=14;fontColor=#1a1a1a;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="380" y="300" width="180" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="1-create-link-6" value="URL Service&lt;br&gt;code = 3 random letters" style="rounded=0;whiteSpace=wrap;html=1;fontSize=14;fontColor=#1a1a1a;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="760" y="300" width="180" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="1-create-link-7" value="Database&lt;br&gt;links(code, long_url)&lt;br&gt;no unique rule" style="shape=cylinder3;boundedLbl=1;backgroundOutline=1;size=10;whiteSpace=wrap;html=1;fontSize=14;fontColor=#1a1a1a;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="1140" y="300" width="180" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="1-create-link-8" value="1. POST /links (long URL)" style="edgeStyle=none;html=1;endArrow=block;endFill=1;strokeWidth=1.5;fontSize=12;labelBackgroundColor=#ffffff;strokeColor=#333333;fontColor=#1a1a1a;exitX=1;exitY=0.3;exitDx=0;exitDy=0;entryX=0;entryY=0.3;entryDx=0;entryDy=0;" edge="1" parent="1" source="1-create-link-5" target="1-create-link-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="1-create-link-9" value="4. short link" style="edgeStyle=none;html=1;endArrow=block;endFill=1;strokeWidth=1.5;fontSize=12;labelBackgroundColor=#ffffff;strokeColor=#333333;fontColor=#1a1a1a;exitX=0;exitY=0.7;exitDx=0;exitDy=0;entryX=1;entryY=0.7;entryDx=0;entryDy=0;" edge="1" parent="1" source="1-create-link-6" target="1-create-link-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="1-create-link-10" value="2. INSERT code + URL" style="edgeStyle=none;html=1;endArrow=block;endFill=1;strokeWidth=1.5;fontSize=12;labelBackgroundColor=#ffffff;strokeColor=#333333;fontColor=#1a1a1a;exitX=1;exitY=0.3;exitDx=0;exitDy=0;entryX=0;entryY=0.3;entryDx=0;entryDy=0;" edge="1" parent="1" source="1-create-link-6" target="1-create-link-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="1-create-link-11" value="3. OK" style="edgeStyle=none;html=1;endArrow=block;endFill=1;strokeWidth=1.5;fontSize=12;labelBackgroundColor=#ffffff;strokeColor=#333333;fontColor=#1a1a1a;exitX=0;exitY=0.7;exitDx=0;exitDy=0;entryX=1;entryY=0.7;entryDx=0;entryDy=0;" edge="1" parent="1" source="1-create-link-7" target="1-create-link-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="1-create-link-12" value="Risk 1: ..." style="rounded=1;arcSize=50;whiteSpace=wrap;html=1;fontSize=13;fontColor=#1a1a1a;fontStyle=1;fillColor=#f8cecc;strokeColor=#b85450;" vertex="1" parent="1">
+          <mxGeometry x="55" y="198" width="220" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="1-create-link-13" value="Risk 2: ..." style="rounded=1;arcSize=50;whiteSpace=wrap;html=1;fontSize=13;fontColor=#1a1a1a;fontStyle=1;fillColor=#f8cecc;strokeColor=#b85450;" vertex="1" parent="1">
+          <mxGeometry x="55" y="250" width="220" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="1-create-link-14" value="Risk 3: ..." style="rounded=1;arcSize=50;whiteSpace=wrap;html=1;fontSize=13;fontColor=#1a1a1a;fontStyle=1;fillColor=#f8cecc;strokeColor=#b85450;" vertex="1" parent="1">
+          <mxGeometry x="55" y="302" width="220" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="1-create-link-15" value="&lt;b&gt;Stored data&lt;/b&gt; (one link)&lt;br&gt;- ...&lt;br&gt;- ...&lt;br&gt;- ..." style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;fontColor=#1a1a1a;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;fillColor=#f5f5f5;strokeColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="55" y="354" width="220" height="100" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="08-url-shortener-2-redirect" name="2 Redirect">
+    <mxGraphModel dx="1600" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2-redirect-1" value="08 URL Shortener: open a short link (first version)" style="text;strokeColor=none;fillColor=none;fontColor=#1a1a1a;html=1;fontSize=22;fontStyle=1;align=left;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="30" y="16" width="1540" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="2-redirect-2" value="A visitor opens a short link. Find the problems and place the red markers.&lt;br&gt;Then improve the flow for many reads. You choose if you use a cache." style="rounded=1;arcSize=6;whiteSpace=wrap;html=1;fontSize=13;fontColor=#1a1a1a;align=left;verticalAlign=top;spacingLeft=10;spacingTop=4;fillColor=#ffffff;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="30" y="62" width="1540" height="78" as="geometry" />
+        </mxCell>
+        <mxCell id="2-redirect-3" value="Risk markers and parts" style="rounded=1;arcSize=2;dashed=1;whiteSpace=wrap;html=1;fontSize=14;fontStyle=1;align=left;verticalAlign=top;spacingLeft=10;spacingTop=4;fillColor=#fafafa;strokeColor=#999999;fontColor=#555555;movable=0;resizable=0;connectable=0;" vertex="1" parent="1">
+          <mxGeometry x="30" y="158" width="270" height="712" as="geometry" />
+        </mxCell>
+        <mxCell id="2-redirect-4" value="Current design" style="rounded=1;arcSize=2;dashed=1;whiteSpace=wrap;html=1;fontSize=14;fontStyle=1;align=left;verticalAlign=top;spacingLeft=10;spacingTop=4;fillColor=#fafafa;strokeColor=#999999;fontColor=#555555;movable=0;resizable=0;connectable=0;" vertex="1" parent="1">
+          <mxGeometry x="320" y="158" width="1250" height="712" as="geometry" />
+        </mxCell>
+        <mxCell id="2-redirect-5" value="Visitor Browser" style="rounded=1;whiteSpace=wrap;html=1;fontSize=14;fontColor=#1a1a1a;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="380" y="300" width="180" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="2-redirect-6" value="URL Service" style="rounded=0;whiteSpace=wrap;html=1;fontSize=14;fontColor=#1a1a1a;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="760" y="300" width="180" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="2-redirect-7" value="Database" style="shape=cylinder3;boundedLbl=1;backgroundOutline=1;size=10;whiteSpace=wrap;html=1;fontSize=14;fontColor=#1a1a1a;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="1140" y="300" width="180" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="2-redirect-8" value="1. GET /aZ3" style="edgeStyle=none;html=1;endArrow=block;endFill=1;strokeWidth=1.5;fontSize=12;labelBackgroundColor=#ffffff;strokeColor=#333333;fontColor=#1a1a1a;exitX=1;exitY=0.3;exitDx=0;exitDy=0;entryX=0;entryY=0.3;entryDx=0;entryDy=0;" edge="1" parent="1" source="2-redirect-5" target="2-redirect-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="2-redirect-9" value="4. page with the long URL" style="edgeStyle=none;html=1;endArrow=block;endFill=1;strokeWidth=1.5;fontSize=12;labelBackgroundColor=#ffffff;strokeColor=#333333;fontColor=#1a1a1a;exitX=0;exitY=0.7;exitDx=0;exitDy=0;entryX=1;entryY=0.7;entryDx=0;entryDy=0;" edge="1" parent="1" source="2-redirect-6" target="2-redirect-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="2-redirect-10" value="2. find long URL by code" style="edgeStyle=none;html=1;endArrow=block;endFill=1;strokeWidth=1.5;fontSize=12;labelBackgroundColor=#ffffff;strokeColor=#333333;fontColor=#1a1a1a;exitX=1;exitY=0.3;exitDx=0;exitDy=0;entryX=0;entryY=0.3;entryDx=0;entryDy=0;" edge="1" parent="1" source="2-redirect-6" target="2-redirect-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="2-redirect-11" value="3. long URL" style="edgeStyle=none;html=1;endArrow=block;endFill=1;strokeWidth=1.5;fontSize=12;labelBackgroundColor=#ffffff;strokeColor=#333333;fontColor=#1a1a1a;exitX=0;exitY=0.7;exitDx=0;exitDy=0;entryX=1;entryY=0.7;entryDx=0;entryDy=0;" edge="1" parent="1" source="2-redirect-7" target="2-redirect-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="2-redirect-12" value="Risk 1: ..." style="rounded=1;arcSize=50;whiteSpace=wrap;html=1;fontSize=13;fontColor=#1a1a1a;fontStyle=1;fillColor=#f8cecc;strokeColor=#b85450;" vertex="1" parent="1">
+          <mxGeometry x="55" y="198" width="220" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="2-redirect-13" value="Risk 2: ..." style="rounded=1;arcSize=50;whiteSpace=wrap;html=1;fontSize=13;fontColor=#1a1a1a;fontStyle=1;fillColor=#f8cecc;strokeColor=#b85450;" vertex="1" parent="1">
+          <mxGeometry x="55" y="250" width="220" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="2-redirect-14" value="Cache (optional)" style="rounded=1;arcSize=30;whiteSpace=wrap;html=1;fontSize=14;fontColor=#1a1a1a;fillColor=#e1d5e7;strokeColor=#9673a6;" vertex="1" parent="1">
+          <mxGeometry x="55" y="302" width="220" height="50" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="08-url-shortener-3-estimates" name="3 Estimates">
+    <mxGraphModel dx="1600" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="3-estimates-1" value="08 URL Shortener: simple estimates" style="text;strokeColor=none;fillColor=none;fontColor=#1a1a1a;html=1;fontSize=22;fontStyle=1;align=left;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="30" y="16" width="1540" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="3-estimates-2" value="Use the exercise assumptions. Show each calculation step in the notes.&lt;br&gt;One day has about 86,400 seconds. One month has about 30 days." style="rounded=1;arcSize=6;whiteSpace=wrap;html=1;fontSize=13;fontColor=#1a1a1a;align=left;verticalAlign=top;spacingLeft=10;spacingTop=4;fillColor=#ffffff;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="30" y="62" width="1540" height="78" as="geometry" />
+        </mxCell>
+        <mxCell id="3-estimates-3" value="Estimates" style="rounded=1;arcSize=2;dashed=1;whiteSpace=wrap;html=1;fontSize=14;fontStyle=1;align=left;verticalAlign=top;spacingLeft=10;spacingTop=4;fillColor=#fafafa;strokeColor=#999999;fontColor=#555555;movable=0;resizable=0;connectable=0;" vertex="1" parent="1">
+          <mxGeometry x="30" y="158" width="1540" height="712" as="geometry" />
+        </mxCell>
+        <mxCell id="3-estimates-4" value="&lt;b&gt;Exercise assumptions&lt;/b&gt;&lt;br&gt;- 1 million new links per month&lt;br&gt;- each link is opened 100 times on average&lt;br&gt;- peak traffic = 5 x average&lt;br&gt;- one stored link = about 500 bytes" style="shape=note;size=14;whiteSpace=wrap;html=1;fontSize=12;fontColor=#1a1a1a;align=left;verticalAlign=top;spacingLeft=6;spacingTop=2;fillColor=#fffbe6;strokeColor=#b3a369;" vertex="1" parent="1">
+          <mxGeometry x="60" y="208" width="420" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="3-estimates-5" value="&lt;b&gt;Creates per second (average)&lt;/b&gt;&lt;br&gt;..." style="shape=note;size=14;whiteSpace=wrap;html=1;fontSize=12;fontColor=#1a1a1a;align=left;verticalAlign=top;spacingLeft=6;spacingTop=2;fillColor=#fffbe6;strokeColor=#b3a369;" vertex="1" parent="1">
+          <mxGeometry x="520" y="208" width="320" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="3-estimates-6" value="&lt;b&gt;Redirects per second (peak)&lt;/b&gt;&lt;br&gt;..." style="shape=note;size=14;whiteSpace=wrap;html=1;fontSize=12;fontColor=#1a1a1a;align=left;verticalAlign=top;spacingLeft=6;spacingTop=2;fillColor=#fffbe6;strokeColor=#b3a369;" vertex="1" parent="1">
+          <mxGeometry x="880" y="208" width="320" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="3-estimates-7" value="&lt;b&gt;Storage for 5 years&lt;/b&gt;&lt;br&gt;..." style="shape=note;size=14;whiteSpace=wrap;html=1;fontSize=12;fontColor=#1a1a1a;align=left;verticalAlign=top;spacingLeft=6;spacingTop=2;fillColor=#fffbe6;strokeColor=#b3a369;" vertex="1" parent="1">
+          <mxGeometry x="1240" y="208" width="300" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="3-estimates-8" value="&lt;b&gt;What do these numbers mean for your design?&lt;/b&gt;&lt;br&gt;..." style="shape=note;size=14;whiteSpace=wrap;html=1;fontSize=12;fontColor=#1a1a1a;align=left;verticalAlign=top;spacingLeft=6;spacingTop=2;fillColor=#fffbe6;strokeColor=#b3a369;" vertex="1" parent="1">
+          <mxGeometry x="60" y="408" width="1480" height="120" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,0 +1,84 @@
+<mxfile host="Electron" agent="system_design course generator" version="24.7.17" type="device" compressed="false">
+  <diagram id="04-more-traffic-1-improve-this-design" name="1 Improve this design">
+    <mxGraphModel dx="1600" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="1-improve-this-design-1" value="04 More Traffic: improve this design for a big sale" style="text;strokeColor=none;fillColor=none;fontColor=#1a1a1a;html=1;fontSize=22;fontStyle=1;align=left;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="30" y="16" width="1540" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="1-improve-this-design-2" value="This is the current design. It has one application server. It keeps login sessions in its own memory.&lt;br&gt;Exercise assumptions: sale peak 400 requests per second. One instance handles about 150 requests per second.&lt;br&gt;Use the spare parts. You choose how many instances you need and where shared session data is stored." style="rounded=1;arcSize=6;whiteSpace=wrap;html=1;fontSize=13;fontColor=#1a1a1a;align=left;verticalAlign=top;spacingLeft=10;spacingTop=4;fillColor=#ffffff;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="30" y="62" width="1540" height="78" as="geometry" />
+        </mxCell>
+        <mxCell id="1-improve-this-design-3" value="Component bank" style="rounded=1;arcSize=2;dashed=1;whiteSpace=wrap;html=1;fontSize=14;fontStyle=1;align=left;verticalAlign=top;spacingLeft=10;spacingTop=4;fillColor=#fafafa;strokeColor=#999999;fontColor=#555555;movable=0;resizable=0;connectable=0;" vertex="1" parent="1">
+          <mxGeometry x="30" y="158" width="270" height="712" as="geometry" />
+        </mxCell>
+        <mxCell id="1-improve-this-design-4" value="Your design" style="rounded=1;arcSize=2;dashed=1;whiteSpace=wrap;html=1;fontSize=14;fontStyle=1;align=left;verticalAlign=top;spacingLeft=10;spacingTop=4;fillColor=#fafafa;strokeColor=#999999;fontColor=#555555;movable=0;resizable=0;connectable=0;" vertex="1" parent="1">
+          <mxGeometry x="320" y="158" width="1250" height="712" as="geometry" />
+        </mxCell>
+        <mxCell id="1-improve-this-design-5" value="Browser" style="rounded=1;whiteSpace=wrap;html=1;fontSize=14;fontColor=#1a1a1a;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="380" y="330" width="180" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="1-improve-this-design-6" value="Application Server&lt;br&gt;(sessions in memory)" style="rounded=0;whiteSpace=wrap;html=1;fontSize=14;fontColor=#1a1a1a;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="760" y="330" width="180" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="1-improve-this-design-7" value="Database" style="shape=cylinder3;boundedLbl=1;backgroundOutline=1;size=10;whiteSpace=wrap;html=1;fontSize=14;fontColor=#1a1a1a;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="1140" y="330" width="180" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="1-improve-this-design-8" value="1. HTTP request" style="edgeStyle=none;html=1;endArrow=block;endFill=1;strokeWidth=1.5;fontSize=12;labelBackgroundColor=#ffffff;strokeColor=#333333;fontColor=#1a1a1a;exitX=1;exitY=0.3;exitDx=0;exitDy=0;entryX=0;entryY=0.3;entryDx=0;entryDy=0;" edge="1" parent="1" source="1-improve-this-design-5" target="1-improve-this-design-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="1-improve-this-design-9" value="4. HTTP response" style="edgeStyle=none;html=1;endArrow=block;endFill=1;strokeWidth=1.5;fontSize=12;labelBackgroundColor=#ffffff;strokeColor=#333333;fontColor=#1a1a1a;exitX=0;exitY=0.7;exitDx=0;exitDy=0;entryX=1;entryY=0.7;entryDx=0;entryDy=0;" edge="1" parent="1" source="1-improve-this-design-6" target="1-improve-this-design-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="1-improve-this-design-10" value="2. SQL query" style="edgeStyle=none;html=1;endArrow=block;endFill=1;strokeWidth=1.5;fontSize=12;labelBackgroundColor=#ffffff;strokeColor=#333333;fontColor=#1a1a1a;exitX=1;exitY=0.3;exitDx=0;exitDy=0;entryX=0;entryY=0.3;entryDx=0;entryDy=0;" edge="1" parent="1" source="1-improve-this-design-6" target="1-improve-this-design-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="1-improve-this-design-11" value="3. rows" style="edgeStyle=none;html=1;endArrow=block;endFill=1;strokeWidth=1.5;fontSize=12;labelBackgroundColor=#ffffff;strokeColor=#333333;fontColor=#1a1a1a;exitX=0;exitY=0.7;exitDx=0;exitDy=0;entryX=1;entryY=0.7;entryDx=0;entryDy=0;" edge="1" parent="1" source="1-improve-this-design-7" target="1-improve-this-design-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="1-improve-this-design-12" value="Load Balancer" style="rounded=1;arcSize=30;whiteSpace=wrap;html=1;fontSize=14;fontColor=#1a1a1a;fillColor=#e1d5e7;strokeColor=#9673a6;" vertex="1" parent="1">
+          <mxGeometry x="55" y="198" width="220" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="1-improve-this-design-13" value="Application Server (instance 2)" style="rounded=0;whiteSpace=wrap;html=1;fontSize=14;fontColor=#1a1a1a;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="55" y="264" width="220" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="1-improve-this-design-14" value="Application Server (instance 3)" style="rounded=0;whiteSpace=wrap;html=1;fontSize=14;fontColor=#1a1a1a;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="55" y="330" width="220" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="1-improve-this-design-15" value="Your choice: where is shared session data stored?" style="rounded=1;dashed=1;dashPattern=8 4;strokeWidth=2;fontStyle=2;whiteSpace=wrap;html=1;fontSize=14;fontColor=#1a1a1a;fillColor=#ffffff;strokeColor=#333333;" vertex="1" parent="1">
+          <mxGeometry x="55" y="396" width="220" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="1-improve-this-design-16" value="&lt;b&gt;Calculation&lt;/b&gt;&lt;br&gt;Instances needed = ..." style="shape=note;size=14;whiteSpace=wrap;html=1;fontSize=12;fontColor=#1a1a1a;align=left;verticalAlign=top;spacingLeft=6;spacingTop=2;fillColor=#fffbe6;strokeColor=#b3a369;" vertex="1" parent="1">
+          <mxGeometry x="55" y="482" width="220" height="80" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="04-more-traffic-2-one-instance-stops" name="2 One instance stops">
+    <mxGraphModel dx="1600" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2-one-instance-stops-1" value="04 More Traffic: one instance stops" style="text;strokeColor=none;fillColor=none;fontColor=#1a1a1a;html=1;fontSize=22;fontStyle=1;align=left;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="30" y="16" width="1540" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="2-one-instance-stops-2" value="1. Copy your improved design from page 1 to this page (select it, Ctrl+C, then Ctrl+V).&lt;br&gt;2. Put the red marker on one instance. Show where new requests go.&lt;br&gt;3. Answer in the note." style="rounded=1;arcSize=6;whiteSpace=wrap;html=1;fontSize=13;fontColor=#1a1a1a;align=left;verticalAlign=top;spacingLeft=10;spacingTop=4;fillColor=#ffffff;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="30" y="62" width="1540" height="78" as="geometry" />
+        </mxCell>
+        <mxCell id="2-one-instance-stops-3" value="Component bank" style="rounded=1;arcSize=2;dashed=1;whiteSpace=wrap;html=1;fontSize=14;fontStyle=1;align=left;verticalAlign=top;spacingLeft=10;spacingTop=4;fillColor=#fafafa;strokeColor=#999999;fontColor=#555555;movable=0;resizable=0;connectable=0;" vertex="1" parent="1">
+          <mxGeometry x="30" y="158" width="270" height="712" as="geometry" />
+        </mxCell>
+        <mxCell id="2-one-instance-stops-4" value="Your design" style="rounded=1;arcSize=2;dashed=1;whiteSpace=wrap;html=1;fontSize=14;fontStyle=1;align=left;verticalAlign=top;spacingLeft=10;spacingTop=4;fillColor=#fafafa;strokeColor=#999999;fontColor=#555555;movable=0;resizable=0;connectable=0;" vertex="1" parent="1">
+          <mxGeometry x="320" y="158" width="1250" height="712" as="geometry" />
+        </mxCell>
+        <mxCell id="2-one-instance-stops-5" value="Stopped" style="rounded=1;arcSize=50;whiteSpace=wrap;html=1;fontSize=13;fontColor=#1a1a1a;fontStyle=1;fillColor=#f8cecc;strokeColor=#b85450;" vertex="1" parent="1">
+          <mxGeometry x="55" y="198" width="220" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="2-one-instance-stops-6" value="&lt;b&gt;What happens&lt;/b&gt;&lt;br&gt;- to requests in progress on the stopped instance?&lt;br&gt;- to users who are logged in?&lt;br&gt;- What does this cost?" style="shape=note;size=14;whiteSpace=wrap;html=1;fontSize=12;fontColor=#1a1a1a;align=left;verticalAlign=top;spacingLeft=6;spacingTop=2;fillColor=#fffbe6;strokeColor=#b3a369;" vertex="1" parent="1">
+          <mxGeometry x="55" y="254" width="220" height="150" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

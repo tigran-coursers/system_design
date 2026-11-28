@@ -1,0 +1,19 @@
+<mxfile host="Electron" agent="system_design course generator" version="24.7.17" type="device" compressed="false">
+  <diagram id="12-marketplace-marketplace" name="Marketplace">
+    <mxGraphModel dx="1600" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="marketplace-1" value="12 Marketplace: final challenge" style="text;strokeColor=none;fillColor=none;fontColor=#1a1a1a;html=1;fontSize=22;fontStyle=1;align=left;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="30" y="16" width="1540" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="marketplace-2" value="Design LocalMarket yourself. Show browsing, ordering, stock changes, payment, and notifications.&lt;br&gt;Mark accepted, completed, and delivered steps. Show what happens when payment succeeds but a later step fails.&lt;br&gt;Use attached, numbered arrows. Add pages if the board gets crowded. Add notes for your three most important choices." style="rounded=1;arcSize=6;whiteSpace=wrap;html=1;fontSize=13;fontColor=#1a1a1a;align=left;verticalAlign=top;spacingLeft=10;spacingTop=4;fillColor=#ffffff;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="30" y="62" width="1540" height="78" as="geometry" />
+        </mxCell>
+        <mxCell id="marketplace-3" value="Your design" style="rounded=1;arcSize=2;dashed=1;whiteSpace=wrap;html=1;fontSize=14;fontStyle=1;align=left;verticalAlign=top;spacingLeft=10;spacingTop=4;fillColor=#fafafa;strokeColor=#999999;fontColor=#555555;movable=0;resizable=0;connectable=0;" vertex="1" parent="1">
+          <mxGeometry x="30" y="158" width="1540" height="712" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
